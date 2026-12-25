@@ -24,9 +24,13 @@
 | 🔵 **Suggests better wording** | Clearer and shorter options that you're free to ignore |
 | ✨ **Improves everything in one tap** | Rewrites the whole text, and shows you the before and after first |
 | 🎭 **12 tones** | Professional, friendly, confident, diplomatic, casual and more. Mix up to three |
+| 📊 **Live writing score** | See how correct, clear and engaging your text is, and how it sounds |
+| 🎯 **Goals** | Say who you're writing to, and the suggestions follow |
+| 💬 **Reply for me** | Three ready replies to a message you received |
 | 🌐 **English ⇄ Arabic** | Formal, casual, or real **Emirati** dialect |
 | 🤖 **Better AI prompts** | Turns a rough idea into a complete prompt for ChatGPT, Claude, Gemini or Midjourney |
 | 🟣 **Works in your other apps** | A small floating **H** brings suggestions to WhatsApp, Gmail, Messages and more |
+| 🌙 **Light, dark or like your phone** | Four accent colours, and true black for AMOLED screens |
 | ⌨️ **Keeps your keyboard** | Works next to Gboard. There's no new keyboard to learn |
 
 > **You're always in control.** Nothing in your text changes until you accept it, and there's always an Undo.
@@ -34,11 +38,13 @@
 <br>
 
 <p align="center">
-  <img src="images/write.png" width="24%" alt="Write tab with mistakes underlined">
+  <img src="images/write.png" width="24%" alt="Write tab in dark, with the writing score">
   <img src="images/live.png" width="24%" alt="Suggestions over the keyboard in another app">
-  <img src="images/studio.png" width="24%" alt="Rewrite Studio with tones">
-  <img src="images/prompt.png" width="24%" alt="AI prompt enhancer">
+  <img src="images/studio.png" width="24%" alt="Reply for me and tones">
+  <img src="images/light.png" width="24%" alt="The same design in light">
 </p>
+
+<p align="center"><img src="images/tablet.png" width="97%" alt="Tablet layout with suggestions next to the text"></p>
 
 <br>
 
@@ -74,7 +80,7 @@
 ## 🚀 Start in three steps
 
 ### 1. Try it straight away
-Open the **Write** tab and type something. Mistakes get a red line, and style ideas get a blue one. Tap **Accept** to fix them. This works without internet and without a key.
+Open the **Write** tab and type something. Mistakes get a red line, and style ideas get a blue one. Swipe a card **right** to accept it or **left** to ignore it. This works without internet and without a key.
 
 ### 2. Add your AI key
 This unlocks deep checking, rewriting, translation and prompts.
