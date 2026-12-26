@@ -22,10 +22,12 @@
 
 | | |
 |---|---|
-| 🔴 **Finds real mistakes** | Grammar, spelling and punctuation, with a short reason for each one |
-| 🔵 **Suggests better wording** | Clearer and shorter options that you're free to ignore |
+| 🔴 **Finds real mistakes first** | From small to big: letters, words, grammar, then the whole sentence and punctuation |
+| 🔵 **Then one best idea** | One better way to say the sentence, with your AI key. Accept it and that sentence is finished, with no second suggestion |
+| 💡 **Ideas in your style** | Normal, professional, detailed, smart, command, friendly request and more |
+| 📖 **Built-in dictionary** | 133,000 English words find typos at once, even offline |
 | ✨ **Improves everything in one tap** | Rewrites the whole text, and shows you the before and after first |
-| 🎭 **12 tones** | Professional, friendly, confident, diplomatic, casual and more. Mix up to three |
+| 🎭 **Many tones** | Professional, friendly, confident, diplomatic, casual and more. Mix up to three |
 | 📊 **Live writing score** | See how correct, clear and engaging your text is, and how it sounds |
 | 🎯 **Goals** | Say who you're writing to, and the suggestions follow |
 | 💬 **Reply for me** | Three ready replies to a message you received |
